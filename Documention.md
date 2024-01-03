@@ -1,5 +1,27 @@
 Since multiple different people will be working on this project, it is crucial that the code is thoroughly documented. That's what this page is for. Every sprite, variable, list, and important function should be documented here.
 
+# Scenes
+
+The different scenes of the game.
+
+## Start
+
+What you see when you click the green flag.
+
+![Start_scene](https://github.com/endless-stars/endless-stars/assets/141518185/2290c336-ecc1-4956-bd30-81fff17a16d1)
+
+## Map
+
+What you see when you click the "Map" button from the Start scene.
+
+![Map_scene](https://github.com/endless-stars/endless-stars/assets/141518185/b8e64e27-0a32-49e3-bd2f-3adebf34a827)
+
+## Grid
+
+What you see when you click on a point in the Map scene.
+
+![Grid_scene](https://github.com/endless-stars/endless-stars/assets/141518185/39e41f34-214f-4df5-8483-a41d995f7890)
+
 # Sprites
 
 ## SceneManager
